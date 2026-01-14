@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: large;
+    font-weight: 500;
+    background-color: rgb(246, 232, 232);
+    color: rgb(14, 3, 19);
+    gap: 50px;
+}
+.inp{
+
+    color: black;
+    background-color: cornflowerblue;
+}
+
+#button{
+    height: 50px;
+    width: 450px;
+    display: flex;
+    justify-content:space-between ;
+    
+   
+
+}
+.form{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+    height: 300px;
+    width: 600px;
+    background-color: rgb(66, 139, 150);
+    box-shadow: 6px 6px 50px rgb(104, 222, 255);
+    border-radius: 10px;
+    gap: 20px;
+}
+#b1{
+    background-color: rgb(45, 189, 117);
+    height: 30px;
+    width: 200px;
+    border-radius: 5px;
+}
+
+#b2{
+    background-color: brown;
+    color: antiquewhite;
+        height: 30px;
+    width: 200px;
+    border-radius: 5px;
+    
+}
+#b3{
+    color: aqua;
+    background-color: rgb(75, 128, 221);
+    color: black;
+    height: 30px;
+    width: 150px;
+    border-radius: 5px;
+    box-shadow: 2px 2px 30px rgb(88, 216, 208);
+    transition: all 0.3s ease;
+}
+#b3 :hover{
+      transform: scale(1.5);
+  background-color: #eee;
+}
+#presentAmount {
+    font-size: 24px;
+    font-weight: bold;
+    color: rgb(0, 0, 0); 
+}
+.show{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+#message{
+    font-size: 20px;
+    font-weight: 600;
+    color: green;
+}
